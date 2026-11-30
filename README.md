@@ -95,10 +95,10 @@
 
 ## 🕘 Recent activity:
 <!--START_SECTION:activity-->
-1. 📦 Pushed [`3efa854`](https://github.com/fangzhou-11/profile-tiktok/commit/3efa854d201204933f3a1a0d4ca7483144624746) to [`main`](https://github.com/fangzhou-11/profile-tiktok/tree/main) in [`fangzhou-11/profile-tiktok`](https://github.com/fangzhou-11/profile-tiktok)
-2. 📦 Pushed [`9aa49e8`](https://github.com/fangzhou-11/profile-tiktok/commit/9aa49e877d7c0fc85b4b95b9c8f810057efe1b5d) to [`main`](https://github.com/fangzhou-11/profile-tiktok/tree/main) in [`fangzhou-11/profile-tiktok`](https://github.com/fangzhou-11/profile-tiktok)
-3. 📦 Pushed [`152714a`](https://github.com/fangzhou-11/profile-tiktok/commit/152714a61f509807eec42af9c9768916ebd94fed) to [`main`](https://github.com/fangzhou-11/profile-tiktok/tree/main) in [`fangzhou-11/profile-tiktok`](https://github.com/fangzhou-11/profile-tiktok)
-4. ⭐ Starred [`morluto/rea`](https://github.com/morluto/rea)
-5. 📦 Pushed [`f33e96d`](https://github.com/fangzhou-11/SuoiNgoc/commit/f33e96d051d564dfcca56d915424f3c7abbcb0e9) to [`main`](https://github.com/fangzhou-11/SuoiNgoc/tree/main) in [`fangzhou-11/SuoiNgoc`](https://github.com/fangzhou-11/SuoiNgoc)
+1. 📦 Pushed [`42247f6`](https://github.com/fangzhou-11/profile-tiktok/commit/42247f6522c3954d564cedcceab93a98a1bbd799) to [`main`](https://github.com/fangzhou-11/profile-tiktok/tree/main) in [`fangzhou-11/profile-tiktok`](https://github.com/fangzhou-11/profile-tiktok)
+2. 📦 Pushed [`3efa854`](https://github.com/fangzhou-11/profile-tiktok/commit/3efa854d201204933f3a1a0d4ca7483144624746) to [`main`](https://github.com/fangzhou-11/profile-tiktok/tree/main) in [`fangzhou-11/profile-tiktok`](https://github.com/fangzhou-11/profile-tiktok)
+3. 📦 Pushed [`9aa49e8`](https://github.com/fangzhou-11/profile-tiktok/commit/9aa49e877d7c0fc85b4b95b9c8f810057efe1b5d) to [`main`](https://github.com/fangzhou-11/profile-tiktok/tree/main) in [`fangzhou-11/profile-tiktok`](https://github.com/fangzhou-11/profile-tiktok)
+4. 📦 Pushed [`152714a`](https://github.com/fangzhou-11/profile-tiktok/commit/152714a61f509807eec42af9c9768916ebd94fed) to [`main`](https://github.com/fangzhou-11/profile-tiktok/tree/main) in [`fangzhou-11/profile-tiktok`](https://github.com/fangzhou-11/profile-tiktok)
+5. ⭐ Starred [`morluto/rea`](https://github.com/morluto/rea)
 <!--END_SECTION:activity-->
 ###
