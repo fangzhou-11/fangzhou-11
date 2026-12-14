@@ -95,10 +95,10 @@
 
 ## 🕘 Recent activity:
 <!--START_SECTION:activity-->
-1. 📦 Pushed [`600d61e`](https://github.com/fangzhou-11/block-puzzle/commit/600d61e31d612b41014734df95b918c8837b3434) to [`main`](https://github.com/fangzhou-11/block-puzzle/tree/main) in [`fangzhou-11/block-puzzle`](https://github.com/fangzhou-11/block-puzzle)
-2. 📦 Pushed [`5b4c140`](https://github.com/fangzhou-11/block-puzzle/commit/5b4c140f3b122a60c9e7b47534fff886c5003c67) to [`main`](https://github.com/fangzhou-11/block-puzzle/tree/main) in [`fangzhou-11/block-puzzle`](https://github.com/fangzhou-11/block-puzzle)
-3. 📦 Pushed [`e9c0386`](https://github.com/fangzhou-11/block-puzzle/commit/e9c0386a02035b074f1e10ddfeee912af7a2ed85) to [`main`](https://github.com/fangzhou-11/block-puzzle/tree/main) in [`fangzhou-11/block-puzzle`](https://github.com/fangzhou-11/block-puzzle)
-4. 📦 Pushed [`49c5b26`](https://github.com/fangzhou-11/block-puzzle/commit/49c5b26efe54aecc9cdc443eec9a61f6a4cfbb69) to [`main`](https://github.com/fangzhou-11/block-puzzle/tree/main) in [`fangzhou-11/block-puzzle`](https://github.com/fangzhou-11/block-puzzle)
-5. 📦 Pushed [`f587872`](https://github.com/fangzhou-11/block-puzzle/commit/f587872ab2ec07e1fcd37e3a1b7017cc36e659a4) to [`main`](https://github.com/fangzhou-11/block-puzzle/tree/main) in [`fangzhou-11/block-puzzle`](https://github.com/fangzhou-11/block-puzzle)
+1. 🎉 Merged PR [`#3`](https://github.com/fangzhou-11/Jior/pull/3) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+2. ℹ️ Assigned PR [`#3`](https://github.com/fangzhou-11/Jior/pull/3) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+3. ℹ️ Assigned PR [`#3`](https://github.com/fangzhou-11/Jior/pull/3) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+4. 💪 Opened PR [`#3`](https://github.com/fangzhou-11/Jior/pull/3) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+5. ⭐ Starred [`TelegramMessenger/Unigram`](https://github.com/TelegramMessenger/Unigram)
 <!--END_SECTION:activity-->
 ###
