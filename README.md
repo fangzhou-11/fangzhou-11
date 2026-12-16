@@ -95,10 +95,10 @@
 
 ## 🕘 Recent activity:
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [`#4`](https://github.com/fangzhou-11/Jior/pull/4) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
-2. 📦 Pushed [`3bdbc36`](https://github.com/fangzhou-11/Jior/commit/3bdbc368fd70f3a523e080cbb7d01b1d6319a31b) to [`main`](https://github.com/fangzhou-11/Jior/tree/main) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
-3. 📦 Pushed [`ff816dc`](https://github.com/fangzhou-11/Jior/commit/ff816dcf39fb6a9171e8a75687eb9c551b9853d2) to [`codex/release-exe`](https://github.com/fangzhou-11/Jior/tree/codex/release-exe) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
-4. 🆕 Created branch codex/release-exe in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
-5. 📦 Pushed [`ed2ff0a`](https://github.com/fangzhou-11/Jior/commit/ed2ff0af9fc7a2302e8ba30834ea24f779d96078) to [`codex/release-exe`](https://github.com/fangzhou-11/Jior/tree/codex/release-exe) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+1. 📦 Pushed [`4aa28b5`](https://github.com/fangzhou-11/Jior/commit/4aa28b51fe36effa93a3e95a4cf0b1030890803c) to [`codex/release-exe`](https://github.com/fangzhou-11/Jior/tree/codex/release-exe) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+2. 📦 Pushed [`8f79490`](https://github.com/fangzhou-11/Jior/commit/8f794907ef74c891e1c5855cd7291b401570b86e) to [`main`](https://github.com/fangzhou-11/Jior/tree/main) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+3. 🆕 Created branch main in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+4. ℹ️ Unassigned PR [`#4`](https://github.com/fangzhou-11/Jior/pull/4) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+5. 💪 Opened PR [`#4`](https://github.com/fangzhou-11/Jior/pull/4) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
 <!--END_SECTION:activity-->
 ###
