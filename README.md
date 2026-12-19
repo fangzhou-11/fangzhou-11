@@ -95,10 +95,10 @@
 
 ## 🕘 Recent activity:
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [`#8`](https://github.com/fangzhou-11/Jior/pull/8) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
-2. 💪 Opened PR [`#8`](https://github.com/fangzhou-11/Jior/pull/8) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
-3. 🎉 Merged PR [`#7`](https://github.com/fangzhou-11/Jior/pull/7) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
-4. 💪 Opened PR [`#7`](https://github.com/fangzhou-11/Jior/pull/7) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
-5. 🎉 Merged PR [`#6`](https://github.com/fangzhou-11/Jior/pull/6) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+1. 🎉 Merged PR [`#10`](https://github.com/fangzhou-11/Jior/pull/10) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+2. ℹ️ Assigned PR [`#10`](https://github.com/fangzhou-11/Jior/pull/10) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+3. ℹ️ Assigned PR [`#10`](https://github.com/fangzhou-11/Jior/pull/10) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+4. 💪 Opened PR [`#10`](https://github.com/fangzhou-11/Jior/pull/10) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+5. 🎉 Merged PR [`#9`](https://github.com/fangzhou-11/Jior/pull/9) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
 <!--END_SECTION:activity-->
 ###
