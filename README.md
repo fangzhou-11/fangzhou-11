@@ -95,10 +95,10 @@
 
 ## 🕘 Recent activity:
 <!--START_SECTION:activity-->
-1. 📦 Pushed [`5dfb075`](https://github.com/fangzhou-11/Jior/commit/5dfb075f62760e09eff28051156aebcb587f5fc0) to [`codex/release-exe`](https://github.com/fangzhou-11/Jior/tree/codex/release-exe) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
-2. 📦 Pushed [`b3a5a0e`](https://github.com/fangzhou-11/Jior/commit/b3a5a0efe3283d45755057ea9e090b969081941d) to [`main`](https://github.com/fangzhou-11/Jior/tree/main) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
-3. 📦 Pushed [`aff618d`](https://github.com/fangzhou-11/Jior/commit/aff618dbffb56f18204a4fa598e9bd3324c2cb8e) to [`main`](https://github.com/fangzhou-11/Jior/tree/main) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
-4. 📦 Pushed [`98f3f62`](https://github.com/fangzhou-11/Jior/commit/98f3f62eef05bc261cfed0426090932f8befdddb) to [`main`](https://github.com/fangzhou-11/Jior/tree/main) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
-5. 🎉 Merged PR [`#10`](https://github.com/fangzhou-11/Jior/pull/10) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+1. 🆕 Created branch codex/pre-release in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+2. 📦 Pushed [`5dfb075`](https://github.com/fangzhou-11/Jior/commit/5dfb075f62760e09eff28051156aebcb587f5fc0) to [`codex/release-exe`](https://github.com/fangzhou-11/Jior/tree/codex/release-exe) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+3. 📦 Pushed [`b3a5a0e`](https://github.com/fangzhou-11/Jior/commit/b3a5a0efe3283d45755057ea9e090b969081941d) to [`main`](https://github.com/fangzhou-11/Jior/tree/main) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+4. 📦 Pushed [`aff618d`](https://github.com/fangzhou-11/Jior/commit/aff618dbffb56f18204a4fa598e9bd3324c2cb8e) to [`main`](https://github.com/fangzhou-11/Jior/tree/main) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+5. 📦 Pushed [`98f3f62`](https://github.com/fangzhou-11/Jior/commit/98f3f62eef05bc261cfed0426090932f8befdddb) to [`main`](https://github.com/fangzhou-11/Jior/tree/main) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
 <!--END_SECTION:activity-->
 ###
