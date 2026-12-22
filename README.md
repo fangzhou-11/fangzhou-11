@@ -95,10 +95,10 @@
 
 ## 🕘 Recent activity:
 <!--START_SECTION:activity-->
-1. 📦 Pushed [`d9a4d08`](https://github.com/fangzhou-11/Jior/commit/d9a4d082741d738aa3a0048ef752f59797b850ca) to [`codex/release-exe`](https://github.com/fangzhou-11/Jior/tree/codex/release-exe) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
-2. 📦 Pushed [`c2da09d`](https://github.com/fangzhou-11/Jior/commit/c2da09d44067266b79cfa8e71b74f3d2da4056aa) to [`codex/release-exe`](https://github.com/fangzhou-11/Jior/tree/codex/release-exe) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
-3. 📦 Pushed [`a4723a3`](https://github.com/fangzhou-11/Jior/commit/a4723a352f85f0b666466a1f18c946cf48ac7146) to [`codex/release-exe`](https://github.com/fangzhou-11/Jior/tree/codex/release-exe) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
-4. 🆕 Created branch codex/pre-release in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
-5. 📦 Pushed [`5dfb075`](https://github.com/fangzhou-11/Jior/commit/5dfb075f62760e09eff28051156aebcb587f5fc0) to [`codex/release-exe`](https://github.com/fangzhou-11/Jior/tree/codex/release-exe) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+1. 🆕 Created branch v1.4.0 in [`fangzhou-11/Ryzork-mine`](https://github.com/fangzhou-11/Ryzork-mine)
+2. 📦 Pushed [`d9a4d08`](https://github.com/fangzhou-11/Jior/commit/d9a4d082741d738aa3a0048ef752f59797b850ca) to [`codex/release-exe`](https://github.com/fangzhou-11/Jior/tree/codex/release-exe) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+3. 📦 Pushed [`c2da09d`](https://github.com/fangzhou-11/Jior/commit/c2da09d44067266b79cfa8e71b74f3d2da4056aa) to [`codex/release-exe`](https://github.com/fangzhou-11/Jior/tree/codex/release-exe) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+4. 📦 Pushed [`a4723a3`](https://github.com/fangzhou-11/Jior/commit/a4723a352f85f0b666466a1f18c946cf48ac7146) to [`codex/release-exe`](https://github.com/fangzhou-11/Jior/tree/codex/release-exe) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+5. 🆕 Created branch codex/pre-release in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
 <!--END_SECTION:activity-->
 ###
