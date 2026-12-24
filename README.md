@@ -95,10 +95,10 @@
 
 ## 🕘 Recent activity:
 <!--START_SECTION:activity-->
-1. ⭐ Starred [`Taiga74164/Akebi-Silver`](https://github.com/Taiga74164/Akebi-Silver)
-2. 🎉 Merged PR [`#11`](https://github.com/fangzhou-11/Jior/pull/11) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
-3. 💪 Opened PR [`#11`](https://github.com/fangzhou-11/Jior/pull/11) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
-4. 🆕 Created branch v1.4.0 in [`fangzhou-11/Ryzork-mine`](https://github.com/fangzhou-11/Ryzork-mine)
-5. 📦 Pushed [`d9a4d08`](https://github.com/fangzhou-11/Jior/commit/d9a4d082741d738aa3a0048ef752f59797b850ca) to [`codex/release-exe`](https://github.com/fangzhou-11/Jior/tree/codex/release-exe) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+1. 🎉 Merged PR [`#12`](https://github.com/fangzhou-11/Jior/pull/12) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+2. 💪 Opened PR [`#12`](https://github.com/fangzhou-11/Jior/pull/12) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+3. ⭐ Starred [`Taiga74164/Akebi-Silver`](https://github.com/Taiga74164/Akebi-Silver)
+4. 🎉 Merged PR [`#11`](https://github.com/fangzhou-11/Jior/pull/11) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+5. 💪 Opened PR [`#11`](https://github.com/fangzhou-11/Jior/pull/11) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
 <!--END_SECTION:activity-->
 ###
