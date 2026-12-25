@@ -95,10 +95,10 @@
 
 ## 🕘 Recent activity:
 <!--START_SECTION:activity-->
-1. 📦 Pushed [`1ff4d1d`](https://github.com/fangzhou-11/Jior/commit/1ff4d1d439aaf365624e2c621688b1a92cb6b0d0) to [`main`](https://github.com/fangzhou-11/Jior/tree/main) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
-2. 📦 Pushed [`5286699`](https://github.com/fangzhou-11/Jior/commit/5286699f71999e946855ad10b9ad8ec528e25eb3) to [`main`](https://github.com/fangzhou-11/Jior/tree/main) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
-3. 🚀 Published release [`Jior v1.5.3`](https://github.com/ZhenXiangLen/Jior/releases/tag/v1.5.3) in [`ZhenXiangLen/Jior`](https://github.com/ZhenXiangLen/Jior)
-4. 🎉 Merged PR [`#17`](https://github.com/fangzhou-11/Jior/pull/17) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
-5. 💪 Opened PR [`#17`](https://github.com/fangzhou-11/Jior/pull/17) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+1. 📦 Pushed [`16cd232`](https://github.com/fangzhou-11/Jior/commit/16cd232a07a4bf05cfaa91b6c161825a8320012b) to [`pre-release`](https://github.com/fangzhou-11/Jior/tree/pre-release) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+2. 📦 Pushed [`6d78699`](https://github.com/fangzhou-11/Jior/commit/6d7869910d79e845786151e4ac904971c3b3b6bf) to [`pre-release`](https://github.com/fangzhou-11/Jior/tree/pre-release) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+3. 📦 Pushed [`1ff4d1d`](https://github.com/fangzhou-11/Jior/commit/1ff4d1d439aaf365624e2c621688b1a92cb6b0d0) to [`main`](https://github.com/fangzhou-11/Jior/tree/main) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+4. 📦 Pushed [`5286699`](https://github.com/fangzhou-11/Jior/commit/5286699f71999e946855ad10b9ad8ec528e25eb3) to [`main`](https://github.com/fangzhou-11/Jior/tree/main) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+5. 🚀 Published release [`Jior v1.5.3`](https://github.com/ZhenXiangLen/Jior/releases/tag/v1.5.3) in [`ZhenXiangLen/Jior`](https://github.com/ZhenXiangLen/Jior)
 <!--END_SECTION:activity-->
 ###
