@@ -95,10 +95,10 @@
 
 ## 🕘 Recent activity:
 <!--START_SECTION:activity-->
-1. 📦 Pushed [`d30d51f`](https://github.com/fangzhou-11/Jior/commit/d30d51f48e8283bd65f592734e6cd013621e692c) to [`main`](https://github.com/fangzhou-11/Jior/tree/main) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
-2. 📦 Pushed [`53a96db`](https://github.com/fangzhou-11/Jior/commit/53a96db2842f481f326a6c6d1ab42cae328f1283) to [`pre-release`](https://github.com/fangzhou-11/Jior/tree/pre-release) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
-3. 📦 Pushed [`16cd232`](https://github.com/fangzhou-11/Jior/commit/16cd232a07a4bf05cfaa91b6c161825a8320012b) to [`pre-release`](https://github.com/fangzhou-11/Jior/tree/pre-release) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
-4. 📦 Pushed [`6d78699`](https://github.com/fangzhou-11/Jior/commit/6d7869910d79e845786151e4ac904971c3b3b6bf) to [`pre-release`](https://github.com/fangzhou-11/Jior/tree/pre-release) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
-5. 📦 Pushed [`1ff4d1d`](https://github.com/fangzhou-11/Jior/commit/1ff4d1d439aaf365624e2c621688b1a92cb6b0d0) to [`main`](https://github.com/fangzhou-11/Jior/tree/main) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+1. 📦 Pushed [`f428e61`](https://github.com/fangzhou-11/Jior/commit/f428e61d9ed4e230208fdfa7b6edcbe0ace1a467) to [`pre-release`](https://github.com/fangzhou-11/Jior/tree/pre-release) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+2. 🚀 Published release [`Jior v1.5.5`](https://github.com/ZhenXiangLen/Jior/releases/tag/v1.5.5) in [`ZhenXiangLen/Jior`](https://github.com/ZhenXiangLen/Jior)
+3. ✅ Created review for PR [`review`](https://github.com/fangzhou-11/Jior/pull/20#pullrequestreview-6513382374) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+4. ✅ Created review for PR [`review`](https://github.com/fangzhou-11/Jior/pull/20#pullrequestreview-6513355810) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+5. 🎉 Merged PR [`#19`](https://github.com/fangzhou-11/Jior/pull/19) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
 <!--END_SECTION:activity-->
 ###
