@@ -95,10 +95,10 @@
 
 ## 🕘 Recent activity:
 <!--START_SECTION:activity-->
-1. 📦 Pushed [`ef5a5ae`](https://github.com/fangzhou-11/Jior/commit/ef5a5aecb90578a4ddedc6f9ddc2faac656f1f35) to [`pre-release`](https://github.com/fangzhou-11/Jior/tree/pre-release) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
-2. 📦 Pushed [`c1788cb`](https://github.com/fangzhou-11/Jior/commit/c1788cbd6131ab13ca60866974a1f2d66400bb1b) to [`main`](https://github.com/fangzhou-11/Jior/tree/main) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
-3. 📦 Pushed [`413f5ea`](https://github.com/fangzhou-11/Jior/commit/413f5ea2e97d4148ce84da886805139fa44df5c4) to [`pre-release`](https://github.com/fangzhou-11/Jior/tree/pre-release) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
-4. 🗑️ Deleted branch codex/pre-release in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
-5. 📦 Pushed [`00075b6`](https://github.com/fangzhou-11/Jior/commit/00075b6a50122969d8bd70b99aa171eee9e15d92) to [`main`](https://github.com/fangzhou-11/Jior/tree/main) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+1. 📦 Pushed [`464e77e`](https://github.com/fangzhou-11/Jior/commit/464e77e5460c0446fbfa666e336b138cf084d03a) to [`main`](https://github.com/fangzhou-11/Jior/tree/main) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+2. 📦 Pushed [`d4b328f`](https://github.com/fangzhou-11/Jior/commit/d4b328f0898c6738b7753e5dfa48578564dc57c3) to [`main`](https://github.com/fangzhou-11/Jior/tree/main) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+3. 📦 Pushed [`ef5a5ae`](https://github.com/fangzhou-11/Jior/commit/ef5a5aecb90578a4ddedc6f9ddc2faac656f1f35) to [`pre-release`](https://github.com/fangzhou-11/Jior/tree/pre-release) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+4. 📦 Pushed [`c1788cb`](https://github.com/fangzhou-11/Jior/commit/c1788cbd6131ab13ca60866974a1f2d66400bb1b) to [`main`](https://github.com/fangzhou-11/Jior/tree/main) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+5. 📦 Pushed [`413f5ea`](https://github.com/fangzhou-11/Jior/commit/413f5ea2e97d4148ce84da886805139fa44df5c4) to [`pre-release`](https://github.com/fangzhou-11/Jior/tree/pre-release) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
 <!--END_SECTION:activity-->
 ###
