@@ -95,10 +95,10 @@
 
 ## 🕘 Recent activity:
 <!--START_SECTION:activity-->
-1. 📦 Pushed [`d2cc525`](https://github.com/fangzhou-11/Jior/commit/d2cc525bbe977f62543c74d14f816870f251e905) to [`pre-release`](https://github.com/fangzhou-11/Jior/tree/pre-release) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
-2. 🆕 Created branch main in [`ZhenXiangLen/Jior`](https://github.com/ZhenXiangLen/Jior)
-3. 📦 Pushed [`464e77e`](https://github.com/fangzhou-11/Jior/commit/464e77e5460c0446fbfa666e336b138cf084d03a) to [`main`](https://github.com/fangzhou-11/Jior/tree/main) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
-4. 📦 Pushed [`d4b328f`](https://github.com/fangzhou-11/Jior/commit/d4b328f0898c6738b7753e5dfa48578564dc57c3) to [`main`](https://github.com/fangzhou-11/Jior/tree/main) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
-5. 📦 Pushed [`ef5a5ae`](https://github.com/fangzhou-11/Jior/commit/ef5a5aecb90578a4ddedc6f9ddc2faac656f1f35) to [`pre-release`](https://github.com/fangzhou-11/Jior/tree/pre-release) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+1. 📦 Pushed [`f95816c`](https://github.com/fangzhou-11/Jior/commit/f95816c6772f530ecf286bb7aab277650bdc3f50) to [`pre-release`](https://github.com/fangzhou-11/Jior/tree/pre-release) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+2. 📦 Pushed [`8714212`](https://github.com/fangzhou-11/Jior/commit/8714212744660bfe58f34dd502e3dba0afaca5a0) to [`main`](https://github.com/fangzhou-11/Jior/tree/main) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+3. 📦 Pushed [`d2cc525`](https://github.com/fangzhou-11/Jior/commit/d2cc525bbe977f62543c74d14f816870f251e905) to [`pre-release`](https://github.com/fangzhou-11/Jior/tree/pre-release) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+4. 🆕 Created branch main in [`ZhenXiangLen/Jior`](https://github.com/ZhenXiangLen/Jior)
+5. 📦 Pushed [`464e77e`](https://github.com/fangzhou-11/Jior/commit/464e77e5460c0446fbfa666e336b138cf084d03a) to [`main`](https://github.com/fangzhou-11/Jior/tree/main) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
 <!--END_SECTION:activity-->
 ###
