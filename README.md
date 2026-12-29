@@ -95,10 +95,10 @@
 
 ## 🕘 Recent activity:
 <!--START_SECTION:activity-->
-1. 📦 Pushed [`f95816c`](https://github.com/fangzhou-11/Jior/commit/f95816c6772f530ecf286bb7aab277650bdc3f50) to [`pre-release`](https://github.com/fangzhou-11/Jior/tree/pre-release) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
-2. 📦 Pushed [`8714212`](https://github.com/fangzhou-11/Jior/commit/8714212744660bfe58f34dd502e3dba0afaca5a0) to [`main`](https://github.com/fangzhou-11/Jior/tree/main) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
-3. 📦 Pushed [`d2cc525`](https://github.com/fangzhou-11/Jior/commit/d2cc525bbe977f62543c74d14f816870f251e905) to [`pre-release`](https://github.com/fangzhou-11/Jior/tree/pre-release) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
-4. 🆕 Created branch main in [`ZhenXiangLen/Jior`](https://github.com/ZhenXiangLen/Jior)
-5. 📦 Pushed [`464e77e`](https://github.com/fangzhou-11/Jior/commit/464e77e5460c0446fbfa666e336b138cf084d03a) to [`main`](https://github.com/fangzhou-11/Jior/tree/main) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+1. 🚀 Published release [`Jior v1.5.6`](https://github.com/ZhenXiangLen/Jior/releases/tag/v1.5.6) in [`ZhenXiangLen/Jior`](https://github.com/ZhenXiangLen/Jior)
+2. 🗣 Commented on [`#21`](https://github.com/fangzhou-11/Jior/pull/21#issuecomment-8174351632) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+3. 🎉 Merged PR [`#21`](https://github.com/fangzhou-11/Jior/pull/21) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+4. ℹ️ Assigned PR [`#21`](https://github.com/fangzhou-11/Jior/pull/21) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+5. ℹ️ Assigned PR [`#21`](https://github.com/fangzhou-11/Jior/pull/21) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
 <!--END_SECTION:activity-->
 ###
