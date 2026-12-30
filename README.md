@@ -95,10 +95,10 @@
 
 ## 🕘 Recent activity:
 <!--START_SECTION:activity-->
-1. 📦 Pushed [`c7f469a`](https://github.com/fangzhou-11/Jior/commit/c7f469a1168ac02a2b5e6fe595ce7d1275a60c7f) to [`pre-release`](https://github.com/fangzhou-11/Jior/tree/pre-release) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
-2. 🚀 Published release [`Jior v1.5.6`](https://github.com/ZhenXiangLen/Jior/releases/tag/v1.5.6) in [`ZhenXiangLen/Jior`](https://github.com/ZhenXiangLen/Jior)
-3. 🗣 Commented on [`#21`](https://github.com/fangzhou-11/Jior/pull/21#issuecomment-8174351632) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
-4. 🎉 Merged PR [`#21`](https://github.com/fangzhou-11/Jior/pull/21) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
-5. ℹ️ Assigned PR [`#21`](https://github.com/fangzhou-11/Jior/pull/21) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+1. ⭐ Starred [`gmh5225/awesome-game-security`](https://github.com/gmh5225/awesome-game-security)
+2. 📦 Pushed [`11bc74e`](https://github.com/fangzhou-11/Jior/commit/11bc74ea918af1156349db6660ba7300c6f10e26) to [`main`](https://github.com/fangzhou-11/Jior/tree/main) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+3. 📦 Pushed [`c7f469a`](https://github.com/fangzhou-11/Jior/commit/c7f469a1168ac02a2b5e6fe595ce7d1275a60c7f) to [`pre-release`](https://github.com/fangzhou-11/Jior/tree/pre-release) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+4. 🚀 Published release [`Jior v1.5.6`](https://github.com/ZhenXiangLen/Jior/releases/tag/v1.5.6) in [`ZhenXiangLen/Jior`](https://github.com/ZhenXiangLen/Jior)
+5. 🗣 Commented on [`#21`](https://github.com/fangzhou-11/Jior/pull/21#issuecomment-8174351632) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
 <!--END_SECTION:activity-->
 ###
