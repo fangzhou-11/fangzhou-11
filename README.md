@@ -95,10 +95,10 @@
 
 ## 🕘 Recent activity:
 <!--START_SECTION:activity-->
-1. 📦 Pushed [`04debfb`](https://github.com/fangzhou-11/Jior/commit/04debfb5da39667f585930efba1b3e7c344a4d70) to [`pre-release`](https://github.com/fangzhou-11/Jior/tree/pre-release) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
-2. 🎉 Merged PR [`#24`](https://github.com/fangzhou-11/Jior/pull/24) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
-3. ℹ️ Assigned PR [`#24`](https://github.com/fangzhou-11/Jior/pull/24) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+1. 📦 Pushed [`224e15b`](https://github.com/fangzhou-11/Jior/commit/224e15b1d62f79fb24496a1858e216e37353a170) to [`main`](https://github.com/fangzhou-11/Jior/tree/main) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+2. 📦 Pushed [`04debfb`](https://github.com/fangzhou-11/Jior/commit/04debfb5da39667f585930efba1b3e7c344a4d70) to [`pre-release`](https://github.com/fangzhou-11/Jior/tree/pre-release) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+3. 🎉 Merged PR [`#24`](https://github.com/fangzhou-11/Jior/pull/24) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
 4. ℹ️ Assigned PR [`#24`](https://github.com/fangzhou-11/Jior/pull/24) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
-5. 💪 Opened PR [`#24`](https://github.com/fangzhou-11/Jior/pull/24) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+5. ℹ️ Assigned PR [`#24`](https://github.com/fangzhou-11/Jior/pull/24) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
 <!--END_SECTION:activity-->
 ###
