@@ -95,10 +95,10 @@
 
 ## 🕘 Recent activity:
 <!--START_SECTION:activity-->
-1. 🆕 Created branch feat/data-format-all-years in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
-2. 📦 Pushed [`6214f5f`](https://github.com/fangzhou-11/Jior/commit/6214f5fd74391befc984780f2e4f0a863030ab25) to [`main`](https://github.com/fangzhou-11/Jior/tree/main) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
-3. 📦 Pushed [`d0e5233`](https://github.com/fangzhou-11/Jior/commit/d0e52334c95eb69be6e125cd97fce9caefab8509) to [`main`](https://github.com/fangzhou-11/Jior/tree/main) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
-4. ℹ️ Assigned PR [`#28`](https://github.com/fangzhou-11/Jior/pull/28) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
-5. ℹ️ Assigned PR [`#28`](https://github.com/fangzhou-11/Jior/pull/28) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+1. 📦 Pushed [`391ab24`](https://github.com/fangzhou-11/Jior/commit/391ab240a86e8cdcde4fb6abdb2565334c6bd381) to [`main`](https://github.com/fangzhou-11/Jior/tree/main) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+2. 🗑️ Deleted branch feat/data-format-all-years in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+3. 🆕 Created branch feat/data-format-all-years in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+4. 📦 Pushed [`6214f5f`](https://github.com/fangzhou-11/Jior/commit/6214f5fd74391befc984780f2e4f0a863030ab25) to [`main`](https://github.com/fangzhou-11/Jior/tree/main) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+5. 📦 Pushed [`d0e5233`](https://github.com/fangzhou-11/Jior/commit/d0e52334c95eb69be6e125cd97fce9caefab8509) to [`main`](https://github.com/fangzhou-11/Jior/tree/main) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
 <!--END_SECTION:activity-->
 ###
