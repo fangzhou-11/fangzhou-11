@@ -95,10 +95,10 @@
 
 ## 🕘 Recent activity:
 <!--START_SECTION:activity-->
-1. 📦 Pushed [`7ce9c52`](https://github.com/fangzhou-11/Jior/commit/7ce9c5248dc1dfe6a40288f1dc1d4ad8ec56cfcf) to [`pre-release`](https://github.com/fangzhou-11/Jior/tree/pre-release) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
-2. 📦 Pushed [`391ab24`](https://github.com/fangzhou-11/Jior/commit/391ab240a86e8cdcde4fb6abdb2565334c6bd381) to [`main`](https://github.com/fangzhou-11/Jior/tree/main) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
-3. 🗑️ Deleted branch feat/data-format-all-years in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
-4. 🆕 Created branch feat/data-format-all-years in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
-5. 📦 Pushed [`6214f5f`](https://github.com/fangzhou-11/Jior/commit/6214f5fd74391befc984780f2e4f0a863030ab25) to [`main`](https://github.com/fangzhou-11/Jior/tree/main) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+1. 📦 Pushed [`e548945`](https://github.com/fangzhou-11/Jior/commit/e548945ba1e717b27023f7251cc927008b837159) to [`pre-release`](https://github.com/fangzhou-11/Jior/tree/pre-release) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+2. 📦 Pushed [`7ce9c52`](https://github.com/fangzhou-11/Jior/commit/7ce9c5248dc1dfe6a40288f1dc1d4ad8ec56cfcf) to [`pre-release`](https://github.com/fangzhou-11/Jior/tree/pre-release) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+3. 📦 Pushed [`391ab24`](https://github.com/fangzhou-11/Jior/commit/391ab240a86e8cdcde4fb6abdb2565334c6bd381) to [`main`](https://github.com/fangzhou-11/Jior/tree/main) in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+4. 🗑️ Deleted branch feat/data-format-all-years in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
+5. 🆕 Created branch feat/data-format-all-years in [`fangzhou-11/Jior`](https://github.com/fangzhou-11/Jior)
 <!--END_SECTION:activity-->
 ###
